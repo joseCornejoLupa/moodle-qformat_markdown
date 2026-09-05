@@ -2,7 +2,9 @@
 
 ![Moodle Plugin CI](https://github.com/JoseCornejoLupa/moodle-qformat_markdown/actions/workflows/moodle-ci.yml/badge.svg)
 
-![Plugin icon](assets/opensource_md_200x200.png)
+<p align="center">
+  <img src="assets/opensource_md_200x200.png" width="200" alt="Plugin icon"/>
+</p>
 
 Import quiz questions into the Moodle question bank from a simple,
 human-friendly Markdown checklist syntax. Write your questions in any
